@@ -101,7 +101,7 @@ const ProjectGrid = () => {
       </div>
 
       {/* Category Selection Bar */}
-      <div className="flex items-center justify-between mb-12 border-b border-border pb-4 relative">
+      <div className="sticky top-[60px] z-[40] bg-white/90 backdrop-blur-md flex items-center justify-between mb-12 border-b border-border pb-4 pt-4 px-2 -mx-2 transition-all duration-300">
         <div className="flex items-center gap-6 md:gap-8 overflow-x-auto no-scrollbar py-2 w-full lg:w-auto">
           {CATEGORIES.map((cat) => (
             <button
@@ -126,7 +126,7 @@ const ProjectGrid = () => {
         <motion.button 
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          className="hidden lg:flex items-center gap-2 border border-border px-4 py-2 rounded-lg text-sm font-semibold hover:border-muted transition-all"
+          className="hidden lg:flex items-center gap-2 border border-border px-4 py-2 rounded-lg text-sm font-semibold hover:border-muted transition-all bg-white"
         >
           <i className="ri-equalizer-line"></i>
           Filters

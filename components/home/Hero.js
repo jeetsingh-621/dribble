@@ -38,7 +38,7 @@ const Hero = () => {
         <div className="flex flex-col gap-6 md:gap-10 text-center lg:text-left items-center lg:items-start">
           <motion.h1 
             variants={itemVariants}
-            className="text-[32px] md:text-[48px] font-bold md:italic text-secondary leading-[1.1] tracking-normal md:tracking-[-0.02em] max-w-[280px] md:max-w-[600px] lg:max-w-none"
+            className="text-[32px] md:text-[48px] font-semibold  text-secondary leading-[1.1] tracking-normal md:tracking-[-0.02em] max-w-[280px] md:max-w-[600px] lg:max-w-none"
           >
             Discover the <br className="hidden md:block" /> World's Top Designers
           </motion.h1>
@@ -100,7 +100,7 @@ const Hero = () => {
               {POPULAR_TAGS.map((tag) => (
                 <motion.button
                   key={tag}
-                  whileHover={{ scale: 1.05, borderColor: "var(--color-muted)" }}
+                  whileHover={{ scale: 1.01 }}
                   whileTap={{ scale: 0.95 }}
                   className="px-4 py-2 rounded-full border border-border text-sm font-semibold text-secondary cursor-pointer transition-all whitespace-nowrap shrink-0"
                 >

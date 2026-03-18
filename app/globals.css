@@ -7,7 +7,7 @@
   --color-bg-light: #f8f7f4;
   --color-border: #e7e7e9;
   
-  --font-sans: var(--font-inter);
+  --font-sans: var(--font-mona-sans);
 }
 
 @keyframes infinite-scroll {
@@ -26,6 +26,7 @@
   --secondary: #0d0c22;
   --muted: #6e6d7a;
   --border: #e7e7e9;
+  --font-mona-sans: "Mona Sans", sans-serif;
 }
 
 * {
@@ -35,7 +36,6 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

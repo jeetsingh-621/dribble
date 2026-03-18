@@ -1,10 +1,11 @@
-import { Inter } from "next/font/google";
+import { Mona_Sans } from "next/font/google";
 import "remixicon/fonts/remixicon.css";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const monaSans = Mona_Sans({
+  variable: "--font-mona-sans",
   subsets: ["latin"],
+  display: 'swap',
 });
 
 export const metadata = {
@@ -12,11 +13,15 @@ export const metadata = {
   description: "Explore work from the most talented and accomplished designers ready to take on your next project.",
 };
 
+import SmoothScroll from "@/components/layout/SmoothScroll";
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} font-sans antialiased text-[#0d0c22]`}>
-        {children}
+      <body className={`${monaSans.className} ${monaSans.variable} antialiased text-[#0d0c22]`}>
+        <SmoothScroll>
+          {children}
+        </SmoothScroll>
       </body>
     </html>
   );

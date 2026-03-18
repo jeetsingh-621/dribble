@@ -1,59 +1,55 @@
-# Dribbble Clone - Next.js & Tailwind CSS
+# Dribbble Clone - Next.js & Tailwind CSS (v4)
 
-A premium, interactive Dribbble landing page clone built with **Next.js 14**, **Tailwind CSS**, and **Framer Motion**. This project features production-level folder structure, smooth animations, and a fully responsive design including a dynamic sticky navigation bar.
+A beautiful and smooth Dribbble landing page clone. Built with the latest tech to look premium and feel super smooth.
 
-## ✨ Features
+## ✨ Key Features
 
-- **Dynamic Sticky Navbar**: Smooth transition from a full menu to a sticky search-focused layout on scroll.
-- **Interactive Hero Section**: High-quality video slider with designer profiles and smooth transitions.
-- **Project Grid**: Responsive masonry-like grid displaying high-quality design shots with hover effects.
-- **Category Slider**: Horizontal scrolling category navigation for easy browsing.
-- **Staggered Animations**: Entrance animations for navigation links and UI elements using Framer Motion.
-- **Mobile Responsive**: Custom mobile menu with accordion dropdowns for a seamless experience on all devices.
-- **Modern UI/UX**: Premium aesthetic using Dribbble's color palette and typography.
+- **Lenis Smooth Scroll**: We added Lenis to make the scrolling experience buttery smooth, just like a high-end website.
+- **Mona Sans Font**: We are using GitHub's **Mona Sans** font to give the project a clean, modern, and professional look.
+- **Smooth Sticky Navbar**: The navbar changes smoothly when you scroll down. No jumps or jerks!
+- **Sticky Filter Bar**: The category bar (Branding, Web Design, etc.) sticks to the top right below the navbar so users can easily filter designs.
+- **Premium Animations**: Using **Framer Motion** for all those sweet hover effects and entrance animations.
+- **Tailwind v4**: Using the latest Tailwind CSS for ultra-fast styling and a modern theme engine.
 
 ## 🚀 Tech Stack
 
-- **Framework**: [Next.js 14 (App Router)](https://nextjs.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Icons**: [Remix Icon](https://remixicon.com/)
-- **Components**: Functional React Components with Hooks.
+- **Framework**: Next.js (App Router)
+- **Styling**: Tailwind CSS v4
+- **Smooth Scroll**: [Lenis](https://lenis.darkroom.engineering/)
+- **Animations**: Framer Motion
+- **Icons**: Remix Icon
+- **Font**: Mona Sans (Google Fonts)
 
-## 🛠️ Setup Instructions
+## 🛠️ How to Run This Project
 
-### 1. Clone the repository
-```bash
-git clone <repository-url>
-cd dribble
-```
+### 1. Download/Clone
+Download the project to your computer.
 
-### 2. Install dependencies
-Make sure you have [Node.js](https://nodejs.org/) installed.
+### 2. Install Dependencies
+Open your terminal in the project folder and run:
 ```bash
 npm install
 ```
 
-### 3. Run the development server
+### 3. Start Developing
+Run the dev server:
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Now open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## 📂 Project Structure
+## 📂 Folders at a Glance
 
-- `app/`: Next.js App Router files (Layouts, Pages, Globals).
+- `app/`: The core of the app (Layout and Styles).
 - `components/`:
-  - `home/`: Page-specific sections (Hero, ProjectGrid, CategorySlider).
-  - `layout/`: Global components (Navbar, Footer, BottomBanner).
-  - `ui/`: Reusable UI elements (Button, ScrollToTop).
-- `constants/`: Configuration files and static data like `NAV_LINKS`, `PROJECTS`, etc.
-- `public/`: Static assets (Videos, Icons).
+  - `home/`: Main parts like Hero, Grid, and Sliders.
+  - `layout/`: Global stuff like Navbar, Footer, and **SmoothScroll wrapper**.
+- `constants/`: All the text and project data is here.
+- `public/`: Images and videos.
 
-## 🎨 Customization
-
-Colors and theme variables are managed in `tailwind.config.mjs` and `app/globals.css`. You can easily tweak the `--primary` and `--secondary` colors to match your branding.
+## 🎨 Design Info
+The colors and fonts are controlled in `app/globals.css`. We use a custom theme that matches the premium Dribbble look.
 
 ---
-Built with ❤️ by Antigravity
+Built for a premium experience! 🚀
