@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Dribbble Clone - Next.js & Tailwind CSS
 
-## Getting Started
+A premium, interactive Dribbble landing page clone built with **Next.js 14**, **Tailwind CSS**, and **Framer Motion**. This project features production-level folder structure, smooth animations, and a fully responsive design including a dynamic sticky navigation bar.
 
-First, run the development server:
+## ✨ Features
 
+- **Dynamic Sticky Navbar**: Smooth transition from a full menu to a sticky search-focused layout on scroll.
+- **Interactive Hero Section**: High-quality video slider with designer profiles and smooth transitions.
+- **Project Grid**: Responsive masonry-like grid displaying high-quality design shots with hover effects.
+- **Category Slider**: Horizontal scrolling category navigation for easy browsing.
+- **Staggered Animations**: Entrance animations for navigation links and UI elements using Framer Motion.
+- **Mobile Responsive**: Custom mobile menu with accordion dropdowns for a seamless experience on all devices.
+- **Modern UI/UX**: Premium aesthetic using Dribbble's color palette and typography.
+
+## 🚀 Tech Stack
+
+- **Framework**: [Next.js 14 (App Router)](https://nextjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Remix Icon](https://remixicon.com/)
+- **Components**: Functional React Components with Hooks.
+
+## 🛠️ Setup Instructions
+
+### 1. Clone the repository
+```bash
+git clone <repository-url>
+cd dribble
+```
+
+### 2. Install dependencies
+Make sure you have [Node.js](https://nodejs.org/) installed.
+```bash
+npm install
+```
+
+### 3. Run the development server
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: Next.js App Router files (Layouts, Pages, Globals).
+- `components/`:
+  - `home/`: Page-specific sections (Hero, ProjectGrid, CategorySlider).
+  - `layout/`: Global components (Navbar, Footer, BottomBanner).
+  - `ui/`: Reusable UI elements (Button, ScrollToTop).
+- `constants/`: Configuration files and static data like `NAV_LINKS`, `PROJECTS`, etc.
+- `public/`: Static assets (Videos, Icons).
 
-## Learn More
+## 🎨 Customization
 
-To learn more about Next.js, take a look at the following resources:
+Colors and theme variables are managed in `tailwind.config.mjs` and `app/globals.css`. You can easily tweak the `--primary` and `--secondary` colors to match your branding.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built with ❤️ by Antigravity
