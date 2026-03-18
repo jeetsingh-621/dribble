@@ -7,7 +7,8 @@ const BottomBanner = () => {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 w-full bg-[#0d0c22] text-white py-4 md:py-5 px-6 md:px-12 z-[60] flex flex-col md:flex-row items-center justify-between gap-4 md:gap-8 animate-in slide-in-from-bottom duration-500 border-t border-white/10">
+    <div className="fixed bottom-0 left-0 w-full bg-[#0d0c22] text-white z-[60] animate-in slide-in-from-bottom duration-500 border-t border-white/10">
+      <div className="section-container py-4 md:py-5 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-8 relative">
       <div className="flex items-center gap-4 flex-1 text-center md:text-left">
         <p className="text-[13px] md:text-[15px] font-medium leading-relaxed max-w-[800px]">
           Get 20% (up to $100) off your first payment for design and development services on Dribbble! Use code <span className="font-bold underline tracking-wide">WELCOME20</span> 🥳
@@ -23,6 +24,7 @@ const BottomBanner = () => {
         >
           <i className="ri-close-line text-2xl"></i>
         </button>
+      </div>
       </div>
     </div>
   );

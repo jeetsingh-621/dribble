@@ -6,9 +6,10 @@ import Button from '@/components/ui/Button';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const NavbarContent = ({ isScrolled, isSearchDropdownOpen, setIsSearchDropdownOpen, searchCategory, setSearchCategory, activeDropdown, setActiveDropdown, isMobileMenuOpen, setIsMobileMenuOpen }) => (
-  <div className={`w-full bg-white px-2 md:px-12 flex items-center justify-between transition-all duration-300 ${
-    isScrolled ? "py-2" : "py-6"
-  }`}>
+  <div className={`w-full bg-white transition-all duration-300`}>
+    <div className={`section-container flex items-center justify-between ${
+      isScrolled ? "py-2" : "py-6"
+    }`}>
     <div className="flex items-center gap-4 lg:gap-8 flex-1">
       {/* Mobile Menu Toggle */}
       <button 
@@ -207,6 +208,7 @@ const NavbarContent = ({ isScrolled, isSearchDropdownOpen, setIsSearchDropdownOp
     <div className="flex items-center gap-3 ml-4 shrink-0">
       <Button variant="ghost" className="text-sm font-semibold hidden sm:block">Sign up</Button>
       <Button className="text-sm font-semibold px-6">Log in</Button>
+    </div>
     </div>
   </div>
 );
